@@ -1,0 +1,13 @@
+Policy Number: P1001
+Policyholder Name: Dev
+Date: 02/02/2025
+Location: Pune
+Description: Major car damage on highway
+Claimant: Dev
+Contact: 9876543210
+Asset Type: Car
+Asset ID: CAR88
+Estimated Damage: 80000
+Claim Type: Vehicle
+Attachments: photos
+Initial Estimate: 80000
